@@ -870,6 +870,12 @@
 		(uuid "3b7381da-2e89-442b-a7a5-c9ad3d2edb1d")
 	)
 	(junction
+		(at 143.51 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44cb0ee6-a243-47e5-81fd-de2ccd08071c")
+	)
+	(junction
 		(at 119.38 101.6)
 		(diameter 0)
 		(color 0 0 0 1)
@@ -942,10 +948,20 @@
 		(uuid "e0b3b68a-2346-408a-92b2-d47725e376f7")
 	)
 	(junction
+		(at 143.51 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f22cdfef-8f1f-4daf-849e-e2b6097670dc")
+	)
+	(junction
 		(at 121.92 99.06)
 		(diameter 0)
 		(color 255 0 13 1)
 		(uuid "f4da7db7-01a1-414f-a007-54dec13203d2")
+	)
+	(no_connect
+		(at 118.11 71.12)
+		(uuid "088dd9e2-ac4f-4131-9545-81e2c40d3565")
 	)
 	(wire
 		(pts
@@ -977,6 +993,26 @@
 			(type default)
 		)
 		(uuid "052eff53-22e6-4f56-8f52-df62181d3842")
+	)
+	(wire
+		(pts
+			(xy 143.51 72.39) (xy 143.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06117b8b-42c9-4ce8-abe2-7e90123bb577")
+	)
+	(wire
+		(pts
+			(xy 161.29 67.31) (xy 161.29 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06dace3e-9841-4c23-9b2e-ec04b4e5dc14")
 	)
 	(wire
 		(pts
@@ -1053,6 +1089,16 @@
 			(color 255 0 13 1)
 		)
 		(uuid "32a4c83c-815e-4d2e-a7dc-ed9fc0d5713e")
+	)
+	(wire
+		(pts
+			(xy 161.29 72.39) (xy 143.51 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "342e065e-dabb-4fac-9d47-401948c77ab8")
 	)
 	(wire
 		(pts
@@ -1164,6 +1210,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 76.2) (xy 143.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67d33d17-6d9f-46aa-b675-3906a221ef44")
+	)
+	(wire
+		(pts
 			(xy 113.03 93.98) (xy 114.3 93.98)
 		)
 		(stroke
@@ -1229,13 +1285,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 76.2) (xy 147.32 76.2)
+			(xy 161.29 67.31) (xy 143.51 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "809d7a34-3f07-4e21-b708-f20ee002e925")
+		(uuid "833ab14a-f633-4b40-af9a-625636c59af8")
 	)
 	(wire
 		(pts
@@ -1291,6 +1347,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 67.31) (xy 143.51 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8f25dc-cf5b-45ea-9b35-20c8930258f8")
+	)
+	(wire
+		(pts
 			(xy 104.14 99.06) (xy 106.68 99.06)
 		)
 		(stroke
@@ -1321,6 +1387,16 @@
 			(color 0 0 0 1)
 		)
 		(uuid "c386cb21-675b-4ee2-9771-e96c097bb2de")
+	)
+	(wire
+		(pts
+			(xy 161.29 73.66) (xy 161.29 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca797842-acdd-4f19-a83d-b1d686694ff1")
 	)
 	(wire
 		(pts
@@ -1410,16 +1486,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 71.12) (xy 118.11 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f59ae121-9fe4-4229-b87c-3aea36c21611")
-	)
-	(wire
-		(pts
 			(xy 106.68 93.98) (xy 113.03 93.98)
 		)
 		(stroke
@@ -1430,17 +1496,33 @@
 		(uuid "f892c45e-7fbb-44eb-be38-7f8cc05328a3")
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 106.68 71.12 270)
+		(lib_id "Amass_XT30U:XT30U")
+		(at 168.91 71.12 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "04114e98-3f6c-4838-9f39-0e0415899877")
-		(property "Reference" "#GND02"
-			(at 101.6 71.12 0)
+		(uuid "06b4a76c-daab-40c4-b629-692adae556df")
+		(property "Reference" "J10"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XT30U"
+			(at 168.91 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT30U-power_1x02_P5.0mm_Vertical"
+			(at 168.91 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1448,17 +1530,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "0 1"
-			(at 107.95 71.1199 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 71.12 0)
+		(property "Datasheet" "https://www.tme.eu/Document/7d9d972ae3468777f69ec2ee99897652/XT30U-M.pdf"
+			(at 168.91 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1466,17 +1539,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 96.52 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 99.06 71.12 0)
+		(property "Description" "Amass XT30U 2-pin Power DC Connector"
+			(at 168.91 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1485,12 +1549,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9614aa32-17f4-4bef-a7a0-dff8bbdb88ec")
+			(uuid "3196bc86-796b-42bb-aaa3-669338081b1d")
+		)
+		(pin "2"
+			(uuid "a47f1f03-babb-4214-b437-67f87fb57b56")
 		)
 		(instances
-			(project ""
+			(project "RDS-2P Плата коммутации двигателей"
 				(path "/f73a4416-8a7c-4278-9d1a-922baee4e7ea"
-					(reference "#GND02")
+					(reference "J10")
 					(unit 1)
 				)
 			)
