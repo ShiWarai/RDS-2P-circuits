@@ -5,6 +5,7 @@
 *.bak
 *~
 _autosave-*
+*.lck
 *.kicad_prl
 
 *-backups/
